@@ -28,6 +28,10 @@ pnpm test modal
 1. Execute `pnpm test:coverage`
 2. Access `http://localhost:4173/`
 
+**Environment on Main Branch**
+
+Access `https://yamada-ui.com/coverage/index.html`
+
 ## Frequently Asked Questions
 
 - Should I add tests when making changes?
