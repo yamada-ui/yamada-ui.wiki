@@ -1,3 +1,7 @@
+<p align='center'>
+  English | <a href='https://github.com/yamada-ui/yamada-ui/wiki/%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88'>日本語</a>
+</p>
+
 This document summaries tips related to testing for Yamada UI.
 
 ## How to Run Tests
