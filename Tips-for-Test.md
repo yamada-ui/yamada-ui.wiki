@@ -34,5 +34,5 @@ pnpm test modal
 
   - No, it is not necessary.
 
-- What is `Codecov`?
+- What is Codecov?
   - In Yamada UI, we use [Codecov](https://about.codecov.io/) to visualize test coverage after creating a PR. If you receive a warning from Codecov, it may indicate that the changes have not been tested. Therefore, it is necessary to either fix the untested changes or add new tests.
