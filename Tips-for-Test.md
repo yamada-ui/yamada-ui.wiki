@@ -1,4 +1,4 @@
-This document summaries tips related to testing for Yamada-UI.
+This document summaries tips related to testing for Yamada UI.
 
 ## How to Run Tests
 
@@ -30,9 +30,9 @@ pnpm test modal
 
   - Yes. However, adding tests is not necessary for typo corrections, documentation updates, or code refactoring.
 
-- Is it necessary to add a changeset file for a PR that only adds tests?
+- Is it necessary to run `pnpm changeset` for a PR that only adds tests?
 
   - No, it is not necessary.
 
-- What is Codecov?
+- What is `Codecov`?
   - In Yamada-UI, we use [Codecov](https://about.codecov.io/) to visualize test coverage after creating a PR. If you receive a warning from Codecov, it may indicate that the changes have not been tested. Therefore, it is necessary to either fix the untested changes or add new tests.
