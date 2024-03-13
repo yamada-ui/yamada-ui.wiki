@@ -32,6 +32,31 @@ pnpm test modal
 
 Access https://yamada-ui.com/coverage/index.html
 
+## npm scripts for testing
+
+### `test`
+
+Use this when you want to run the tests just once.
+
+### `test:watch`
+
+Use this when you want to re-run tests every time a file change is detected.
+
+### `test:coverage`
+
+Use this when you want to run tests and check coverage.
+
+### `test:ui`
+
+Use this when you want to use the beautiful UI;
+
+![image](https://github.com/yamada-ui/yamada-ui/assets/33865215/ffa72f8a-8484-4217-bc6d-435a549d13ed)
+
+
+### `test:ci`
+
+This is a command for CI (Continuous Integration). It is rarely used on a local machine during development.
+
 ## Frequently Asked Questions
 
 - Should I add tests when making changes?
