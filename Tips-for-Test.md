@@ -30,7 +30,7 @@ pnpm test modal
 
 **Environment on Main Branch**
 
-Access `https://yamada-ui.com/coverage/index.html`
+Access https://yamada-ui.com/coverage/index.html
 
 ## Frequently Asked Questions
 
