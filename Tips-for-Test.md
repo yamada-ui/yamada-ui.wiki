@@ -25,8 +25,11 @@ pnpm test modal
 
 **Local Environment**
 
-1. Execute `pnpm test:coverage`
-2. Access `http://localhost:4173/`
+1. Execute `pnpm test:ui`
+2. Access `http://localhost:51204/__vitest__/`
+3. Click on the red frame.
+<img width="485" alt="スクリーンショット 2024-03-26 午後6 29 49" src="https://github.com/yamada-ui/yamada-ui/assets/83833293/4c013c01-2ebe-4ecf-a129-973966c8c40c">
+
 
 **Environment on Main Branch**
 
