@@ -33,7 +33,7 @@ pnpm test modal
 
 **Environment on Main Branch**
 
-Access https://app.codecov.io/gh/yamada-ui/yamada-ui
+Access [Codecov](https://app.codecov.io/gh/yamada-ui/yamada-ui)
 
 ## npm scripts for testing
 
