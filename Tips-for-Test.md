@@ -45,10 +45,6 @@ Use this when you want to run the tests just once.
 
 Use this when you want to re-run tests every time a file change is detected.
 
-### `test:coverage`
-
-Use this when you want to run tests and check coverage.
-
 ### `test:ui`
 
 Use this when you want to use the beautiful UI;
