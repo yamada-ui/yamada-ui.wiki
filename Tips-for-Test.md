@@ -72,3 +72,6 @@ This is a command for CI (Continuous Integration). It is rarely used on a local 
 </p>
 
 This document summaries tips related to testing for Yamada UI.
+
+## Prerequisites
+
